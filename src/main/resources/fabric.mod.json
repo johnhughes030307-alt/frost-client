@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "frostclient",
+  "version": "${version}",
+  "name": "Frost Client",
+  "description": "An all-in-one, fully customizable client HUD for any server: keystrokes with CPS, coordinates/biome/FPS/ping, armor durability, potion timers, a compass bar, toggle sprint, and low-health and tool-breaking warnings. Press Right Shift to open the menu.",
+  "authors": ["Frost Client Team"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.frostclient.client.FrostClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
